@@ -2,16 +2,7 @@
 
 ### 🚀 Computer Science @ Santa Clara University | Aspiring Software/ML Engineer
 
-🔭 I enjoy building AI systems that solve real-world issues and create impact
-
----
-
-### 🔧 Skills
-
-- **Languages/frameworks:**  Python, Go, Java, JavaScript, TypeScript, Node.js, React.js, Flask, C/C++, Swift, SQL, FastAPI
-- **Tools:** Git, Claude Code, Codex, Cursor, Vercel, Postman, Slack, Jira
-- **AI/ML**: NumPy, SciPy, PyTorch, LangChain, LangGraph, LlamaIndex, Hugging Face, scikit-learn
-- **Cloud/database:** AWS, SQLite, Firebase, MongoDB, Docker, Redis, PostgreSQL
+🔭 I enjoy building high-impact AI projects that solve real-world issues
 
 ---
 
