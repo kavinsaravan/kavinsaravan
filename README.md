@@ -2,7 +2,7 @@
 
 ### 🚀 Computer Science @ Santa Clara University
 
-🔭 I enjoy building intelligent and secure AI systems that solve real-world problems. I'm particularly interested in the intersection of software engineering, security, and applied AI.
+🔭 I enjoy building intelligent and secure AI systems that solve real-world problems. I'm particularly interested in the intersection of software engineering, security, and applied ML.
 
 ---
 
