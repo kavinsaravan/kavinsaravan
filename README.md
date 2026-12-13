@@ -27,7 +27,7 @@
 ---
 ### 🧰 Skills
 **Languages:** Python · Java · C++ · JavaScript · Go · SQL  
-**AI/ML:** PyTorch · LLMs · RAG · MCP · Agents
+**AI/ML:** PyTorch · LLMs · RAG · MCP · Agents  
 **Cloud/Infra:** Docker · AWS · GCP · Redis · MongoDB · PostgreSQL
 
 ### 📫 Connect with me
